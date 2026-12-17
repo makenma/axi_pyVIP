@@ -42,3 +42,7 @@ results.xml
 
 # Independent upstream checkout. Local comparison sources live in tb/tvip_compare/.
 /tvip-axi/
+
+# Local verification environment and tutorial
+/cmn_rni_diff/
+/用AI生成硬件验证环境_工程实践教程.docx

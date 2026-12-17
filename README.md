@@ -207,8 +207,7 @@ AxSNOOP 编码）、`lock`、`bar`、`addr_user`、`addr_trace`。
 用 `response_user`、`response_trace` 保留每拍返回字段。
 原有的 `response` 仍为低两位的 `AxiResponse` 列表。
 
-[CMN RN-I 差分环境](cmn_rni_diff/README.md) 使用真实 CMN-700 RN-I 和 Synopsys
-AMBA VIP 对比两种 Python 主端模式的请求和返回。
+CMN-700 RN-I 差分环境单独维护，未包含在本仓库中。
 
 ## 与 tvip-axi 的对应/差异
 
