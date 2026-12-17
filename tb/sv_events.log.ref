@@ -1,0 +1,23 @@
+EVT 2 AW id=0x1 addr=0x1000 len=4 size=8 burst=1
+EVT 2 W data=0x1111111111111111 strb=0xff last=0
+EVT 3 W data=0x2222222222222222 strb=0xff last=0
+EVT 4 W data=0x3333333333333333 strb=0xff last=0
+EVT 5 W data=0x4444444444444444 strb=0xff last=1
+EVT 6 B id=0x1 resp=0
+EVT 7 AW id=0x2 addr=0x2fc0 len=2 size=8 burst=1
+EVT 7 W data=0xaa55aa55aa55aa55 strb=0xff last=0
+EVT 8 W data=0x55aa55aa55aa55aa strb=0xff last=1
+EVT 9 B id=0x2 resp=0
+EVT 10 AR id=0x3 addr=0x1000 len=4 size=8 burst=1
+EVT 11 R id=0x3 data=0x1111111111111111 resp=0 last=0
+EVT 12 R id=0x3 data=0x2222222222222222 resp=0 last=0
+EVT 13 R id=0x3 data=0x3333333333333333 resp=0 last=0
+EVT 14 R id=0x3 data=0x4444444444444444 resp=0 last=1
+EVT 15 AR id=0x1 addr=0x2fc0 len=2 size=8 burst=1
+EVT 16 R id=0x1 data=0xaa55aa55aa55aa55 resp=0 last=0
+EVT 17 R id=0x1 data=0x55aa55aa55aa55aa resp=0 last=1
+EVT 18 AW id=0x0 addr=0x3000 len=1 size=8 burst=1
+EVT 18 W data=0xdeadbeefcafef00d strb=0xff last=1
+EVT 19 B id=0x0 resp=0
+EVT 20 AR id=0x2 addr=0x3000 len=1 size=8 burst=1
+EVT 21 R id=0x2 data=0xdeadbeefcafef00d resp=0 last=1
